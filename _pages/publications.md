@@ -9,13 +9,14 @@ author_profile: true
 
 ## 2026
 
+- **Less is more: a non-verbal approach to anti-exhaustivity** <br>
+Claire Rong, Shiyun Dong. <br>
+_Journal of Logic, Language and Information_ <br> [[link]](https://rdcu.be/dcX3Nn9ST7ra)
 - **Plurals under quantification: disentangling readings and gradient effects** <br>
 Claire Rong, Benjamin Spector. <br>
 [Accepted pending revisions at _Semantics & Pragmatics_.] <br>
 [[lingbuzz]](https://lingbuzz.net/lingbuzz/010102)
-- **Less is more: a non-verbal approach to anti-exhaustivity** <br>
-Claire Rong, Shiyun Dong. <br>
-[Accepted pending revisions at _Journal of Logic, Language and Information_.]
+
 
 # Conference proceedings
 
