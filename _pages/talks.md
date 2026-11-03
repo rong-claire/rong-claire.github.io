@@ -17,6 +17,8 @@ author_profile: true
 
 ## 2026 
 
+- (upcoming) December 2026 - **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** [Poster] <br> With Kathryn Davidson. <br> 25th Amsterdam Colloquium, Institute for Logic, Language and Computation (ILLC), Amsterdam. <br>
+
 - September 2026 - **Plurals under universal quantification: disentangling readings from gradient effects** [Poster] <br>
   With Benjamin Spector. <br>
   31st Sinn und Bedeutung (**SuB**), Nantes Université. <br>
