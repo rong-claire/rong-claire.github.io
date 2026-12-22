@@ -21,14 +21,14 @@ Claire Rong, Benjamin Spector. <br>
 # Conference proceedings
 
 ## 2026
-- **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** <br> With Kathryn Davidson. <br> Proceedings of the 25th Amsterdam Colloquium. <br> [[link]](https://platform.openjournals.nl/PAC/article/view/28758/30105)
+- **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** <br> Claire Rong, Kathryn Davidson. <br> Proceedings of the 25th Amsterdam Colloquium. <br> [[link]](https://platform.openjournals.nl/PAC/article/view/28758/30105)
 
-- **An impossibility theorem of aggregating semantic rankings under non-monotonic quantification** <br> Proceedings of the ESSLLI 2026 Student Session. <br> [[link]](https://philpapers.org/archive/JOSPOT-2.pdf#page=58)
+- **An impossibility theorem of aggregating semantic rankings under non-monotonic quantification** <br> Claire Rong. <br> Proceedings of the ESSLLI 2026 Student Session. <br> [[link]](https://philpapers.org/archive/JOSPOT-2.pdf#page=58)
 
 ## 2025
 
-- **Less is more: a non-verbal approach to anti-exhaustivity** <br> With Shiyun Dong, based on joint work with Benjamin Spector. <br> Proceedings of the ESSLLI 2025 Student Session. <br> [[link]](https://philpapers.org/archive/GRAPOT-20.pdf#page=140)
-- **Plurals under quantification: a comparison of English and Mandarin** <br> Proceedings of the ESSLLI 2025 Student Session. <br> [[link]](https://philpapers.org/archive/GRAPOT-20.pdf#page=133)
+- **Less is more: a non-verbal approach to anti-exhaustivity** <br> Claire Rong, Shiyun Dong. (based on joint work with Benjamin Spector) <br> Proceedings of the ESSLLI 2025 Student Session. <br> [[link]](https://philpapers.org/archive/GRAPOT-20.pdf#page=140)
+- **Plurals under quantification: a comparison of English and Mandarin** <br> Claire Rong. <br> Proceedings of the ESSLLI 2025 Student Session. <br> [[link]](https://philpapers.org/archive/GRAPOT-20.pdf#page=133)
 
 # Manuscripts
 
