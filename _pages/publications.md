@@ -21,8 +21,9 @@ Claire Rong, Benjamin Spector. <br>
 # Conference proceedings
 
 ## 2026
+- **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** <br> With Kathryn Davidson. <br> Proceedings of the 25th Amsterdam Colloquium. <br> [[link]](https://platform.openjournals.nl/PAC/article/view/28758/30105)
 
-**An impossibility theorem of aggregating semantic rankings under non-monotonic quantification** <br> Proceedings of the ESSLLI 2026 Student Session. <br> [[link]](https://philpapers.org/archive/JOSPOT-2.pdf#page=58)
+- **An impossibility theorem of aggregating semantic rankings under non-monotonic quantification** <br> Proceedings of the ESSLLI 2026 Student Session. <br> [[link]](https://philpapers.org/archive/JOSPOT-2.pdf#page=58)
 
 ## 2025
 
