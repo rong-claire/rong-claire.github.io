@@ -9,7 +9,7 @@ author_profile: true
 ## 2026
 
 - January 2026 - **Plurals under quantification: new experimental perspectives** <br>
-  - NihiL seminar, Institute for Logic, Language and Computation, University of Amsterdam. <br>
+  - NihiL seminar, Institute for Logic, Language and Computation (ILLC), University of Amsterdam. <br>
   [[slides]](https://rong-claire.github.io/files/NihiL_slides_final.pdf)
   - LINGUAE seminar, Institut Jean Nicod, École Normale Supérieure, Paris.
 
@@ -17,7 +17,8 @@ author_profile: true
 
 ## 2026 
 
-- (upcoming) December 2026 - **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** [Poster] <br> With Kathryn Davidson. <br> 25th Amsterdam Colloquium, Institute for Logic, Language and Computation (ILLC), Amsterdam. <br>
+- December 2026 - **Definiteness, domain restriction, and classifier phrases in Cantonese and Mandarin** [Poster] <br> With Kathryn Davidson. <br> 25th Amsterdam Colloquium, Institute for Logic, Language and Computation (ILLC), University of Amsterdam. <br>
+[[link]](https://rong-claire.github.io/files/AC2026_poster.pdf) [[proceedings paper]](https://platform.openjournals.nl/PAC/article/view/28758/30105)
 
 - September 2026 - **Plurals under universal quantification: disentangling readings from gradient effects** [Poster] <br>
   With Benjamin Spector. <br>
@@ -26,7 +27,7 @@ author_profile: true
 
 - July/August 2026 - **An impossibility theorem of aggregating semantic rankings under non-monotonic quantification** [Talk] <br>
     - Student Session, 37th European Summer School in Logic, Language and Information (**ESSLLI**), Charles University, Prague. <br>
-     [[slides]](https://rong-claire.github.io/files/ESSLLI_impossibility_theorem_slides.pdf)  [[pre-proceedings paper]](https://drive.google.com/file/d/1imE2hAubQYmfDDgMbXMX5SIrN7V67ZxC/view) <br>
+     [[slides]](https://rong-claire.github.io/files/ESSLLI_impossibility_theorem_slides.pdf)  [[proceedings paper]](https://philpapers.org/archive/JOSPOT-2.pdf#page=58) <br>
     - 33rd Conference of the European Society for Philosophy and Psychology (**ESPP**), Utrecht University. <br>
 
 
@@ -54,7 +55,7 @@ author_profile: true
   [[slides]](https://rong-claire.github.io/files/ESSLLI_anti_exh_slides.pdf) [[proceedings paper]](https://philpapers.org/archive/GRAPOT-20.pdf#page=140)
 
 - August 2025 – **Plurals under quantification: a comparison of English and Mandarin** [Poster] <br> Student Session, 36th European Summer School in Logic, Language and Information (**ESSLLI**), Ruhr Universität Bochum, Germany. <br>
-  [[link]](https://rong-claire.github.io/files/Poster_ESSLLI_Rong.pdf) 
+  [[link]](https://rong-claire.github.io/files/Poster_ESSLLI_Rong.pdf) [[proceedings paper]](https://philpapers.org/archive/GRAPOT-20.pdf#page=133)
 
 - June 2025 – **Plurals under quantification: new experimental perspectives** [Talk, online]  <br>
   8th Forum on Cantonese Linguistics (**FoCaL**), University of Hong Kong.
